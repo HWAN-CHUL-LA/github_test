@@ -1,0 +1,162 @@
+{
+  "keywords": {
+    "humanoid": 3,
+    "robot": 2,
+    "robotics": 2,
+    "robotaxi": 3,
+    "autonomous": 2,
+    "fsd": 2,
+    "optimus": 3,
+    "figure": 2,
+    "unitree": 3,
+    "tesla": 2,
+    "nvidia": 2,
+    "openai": 2,
+    "anthropic": 2,
+    "deepmind": 2,
+    "agi": 2,
+    "ai": 1,
+    "llm": 1,
+    "foundation model": 2,
+    "world model": 2,
+    "open-source": 2,
+    "open source": 2,
+    "launch": 1,
+    "unveil": 2,
+    "first": 1,
+    "record": 1,
+    "demo": 1,
+    "factory": 1,
+    "mass production": 3,
+    "人形": 3,
+    "机器人": 2,
+    "ロボット": 2,
+    "ヒューマノイド": 3
+  },
+  "youtube": [
+    {
+      "handle": "figureai",
+      "region": "US"
+    },
+    {
+      "handle": "Tesla",
+      "region": "US"
+    },
+    {
+      "handle": "BostonDynamics",
+      "region": "US"
+    },
+    {
+      "handle": "1X-tech",
+      "region": "US/NO"
+    },
+    {
+      "handle": "AgilityRobotics",
+      "region": "US"
+    },
+    {
+      "handle": "physical_intelligence",
+      "region": "US"
+    },
+    {
+      "handle": "NVIDIA",
+      "region": "US"
+    },
+    {
+      "handle": "OpenAI",
+      "region": "US"
+    },
+    {
+      "handle": "anthropic-ai",
+      "region": "US"
+    },
+    {
+      "handle": "GoogleDeepMind",
+      "region": "UK/US"
+    },
+    {
+      "handle": "UnitreeRobotics",
+      "region": "CN"
+    },
+    {
+      "handle": "UBTECHRobotics",
+      "region": "CN"
+    },
+    {
+      "handle": "NEURARobotics",
+      "region": "DE"
+    },
+    {
+      "handle": "ToyotaResearchInstitute",
+      "region": "JP/US"
+    }
+  ],
+  "rss": [
+    {
+      "name": "The Robot Report",
+      "url": "https://www.therobotreport.com/feed/",
+      "region": "US"
+    },
+    {
+      "name": "IEEE Spectrum Robotics",
+      "url": "https://spectrum.ieee.org/feeds/topic/robotics.rss",
+      "region": "US"
+    },
+    {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "region": "US"
+    },
+    {
+      "name": "Interesting Engineering",
+      "url": "https://interestingengineering.com/feed",
+      "region": "US"
+    },
+    {
+      "name": "Electrek (Tesla)",
+      "url": "https://electrek.co/guides/tesla/feed/",
+      "region": "US"
+    },
+    {
+      "name": "Pandaily",
+      "url": "https://pandaily.com/feed/",
+      "region": "CN"
+    },
+    {
+      "name": "SCMP Tech",
+      "url": "https://www.scmp.com/rss/36/feed",
+      "region": "CN"
+    },
+    {
+      "name": "TechNode",
+      "url": "https://technode.com/feed/",
+      "region": "CN"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/feed/",
+      "region": "DE"
+    },
+    {
+      "name": "Robohub",
+      "url": "https://robohub.org/feed/",
+      "region": "EU"
+    },
+    {
+      "name": "ITmedia AI+",
+      "url": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+      "region": "JP"
+    },
+    {
+      "name": "ロボスタ",
+      "url": "https://robotstart.info/feed",
+      "region": "JP"
+    },
+    {
+      "name": "arXiv cs.RO",
+      "url": "https://rss.arxiv.org/rss/cs.RO",
+      "region": "paper",
+      "weight": 0.4
+    }
+  ]
+}

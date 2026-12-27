@@ -1,0 +1,10 @@
+{
+  "name": "ai-robot-shorts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "collect": "node scripts/collect.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "dependencies": { "playwright": "^1.50.0" }
+}
