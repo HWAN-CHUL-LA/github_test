@@ -17,11 +17,12 @@ const run = (cmd, args) => execFileSync(cmd, args, { stdio: ['ignore', 'pipe', '
 const dur = f => Number(run('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]).toString());
 const plain = s => s.replace(/\*/g, '');
 const weight = s => plain(s).replace(/\s/g, '').length + 2;       // 자막 한 덩이의 읽기 가중치
+const proxy = (p => p ? ['--proxy', p] : [])(process.env.HTTPS_PROXY || process.env.https_proxy);   // aiohttp는 프록시 환경변수를 자동으로 안 씀
 const GAP = 0.22;                                                 // 장면 사이 숨 고르기
 
 const engines = {
   edge(text, f) {
-    run('python3', ['-m', 'edge_tts', '--voice', sb.voice || 'ko-KR-SunHiNeural', `--rate=${sb.rate || '+15%'}`, '--text', text, '--write-media', f + '.mp3']);
+    run('python3', ['-m', 'edge_tts', '--voice', sb.voice || 'ko-KR-SunHiNeural', `--rate=${sb.rate || '+15%'}`, ...proxy, '--text', text, '--write-media', f + '.mp3']);
     run('ffmpeg', ['-y', '-v', 'error', '-i', f + '.mp3', '-af', 'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse', '-ar', '44100', '-ac', '1', f]);
     fs.rmSync(f + '.mp3');
   },
